@@ -1,0 +1,6 @@
+[user]
+    name = Marcus Karlsson
+    email = hillbillydev@gmail.com
+
+[init]
+    defaultBranch = master
